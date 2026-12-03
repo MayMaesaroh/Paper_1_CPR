@@ -1,0 +1,20 @@
+{
+  "python": "3.12.14",
+  "scipy": "1.17.0",
+  "numpy": "2.3.5",
+  "highs": "1.8.0",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "monetary_unit": "synthetic IDR 1000",
+  "study": "finite model verification only",
+  "grid_cases": 243,
+  "targeted_cases": 13,
+  "total": 256,
+  "feasible": 32,
+  "infeasible": 224,
+  "unknown": 0,
+  "agreement": 256,
+  "mutations_rejected": 64,
+  "mutations_total": 64,
+  "enumerated_candidates": 6104,
+  "script_sha256": "ef904c1941ae3624cab8ab30a9af9371b15344fa01e8cd3eb7a2e10a7ba4a767"
+}

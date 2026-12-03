@@ -1,0 +1,322 @@
+[
+  {
+    "id": "G145",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G145",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G146",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G146",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G148",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G148",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G149",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G149",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G151",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G151",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G152",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G152",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G154",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G154",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G155",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G155",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G157",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G157",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G158",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G158",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G160",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G160",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G161",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G161",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G211",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G211",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G214",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G214",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G226",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G226",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G227",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G227",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G229",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G229",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G230",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G230",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G232",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G232",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G233",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G233",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G235",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G235",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G236",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G236",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G238",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G238",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G239",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G239",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G241",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G241",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "G242",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "G242",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "T01",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "T01",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "T07",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "T07",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "T08",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "T08",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "T09",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "T09",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "T10",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "T10",
+    "field": "shipping",
+    "rejected": true
+  },
+  {
+    "id": "T11",
+    "field": "prices",
+    "rejected": true
+  },
+  {
+    "id": "T11",
+    "field": "shipping",
+    "rejected": true
+  }
+]
